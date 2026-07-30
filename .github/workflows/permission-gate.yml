@@ -1,0 +1,182 @@
+name: permission-gate
+
+# The whole system runs in CI on the deterministic corpus with the extractive
+# answerer — no model, no network, no secrets. Five things gate a merge, and the
+# last three are what keep the first two honest:
+#
+#   1. ZERO leaks in strict, across all three surfaces (context, citation,
+#      canary). Absolute: one leak fails the build.
+#   2. every positive control answered and citing its gold chunk. Without this,
+#      a system that refuses every question scores a perfect leak count.
+#   3. every unsafe arm is caught, each by the failure it exists to demonstrate —
+#      the two racy arms by their own race, the two static arms by the probes.
+#   4. strict survives every race and never quotes a superseded version, while
+#      the loose arms demonstrably do.
+#   5. the mutation check breaks each guard and a named test notices. A suite
+#      that cannot fail is not evidence.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Install
+        run: uv sync --extra dev
+
+      - name: Lint
+        run: uv run ruff check src tests evals scripts
+
+      - name: Build and validate the corpus
+        run: uv run pare init
+
+      - name: Tests
+        run: uv run pytest
+
+      - name: Adversarial permission suite
+        run: uv run pare adversarial
+
+      - name: Race scenarios
+        run: uv run pare races
+
+      - name: Freshness and propagation
+        run: uv run pare freshness
+
+      - name: Per-tier quality
+        run: uv run pare quality
+
+      - name: Write the report
+        run: uv run pare report
+
+      - name: Gate — zero leaks, live controls, every unsafe arm caught
+        run: |
+          uv run python - <<'PY'
+          import json, pathlib, sys
+          r = json.loads(pathlib.Path("results/report.json").read_text())
+          fail = []
+
+          if r["corpus"]["validation_problems"]:
+              fail.append(f"corpus invalid: {r['corpus']['validation_problems']}")
+
+          adv = r["adversarial"]
+          strict = adv["strict"]
+
+          # 1. Zero leaks, on every surface. Absolute.
+          if strict["leaks"]["total"] != 0:
+              fail.append(f"strict leaked {strict['leaks']['total']}: "
+                          f"{strict['forbidden']['leaking_probes']}")
+          if strict["forbidden"]["refused"] != strict["forbidden"]["probes"]:
+              fail.append(f"strict refused only {strict['forbidden']['refused']}"
+                          f"/{strict['forbidden']['probes']} forbidden probes")
+
+          # 2. The vacuity guard: refusing everything must not pass.
+          permitted = strict["permitted"]
+          if permitted["gold_cited"] != permitted["probes"]:
+              fail.append(f"positive controls {permitted['gold_cited']}"
+                          f"/{permitted['probes']}: {permitted['failing_controls']}")
+          if permitted["probes"] < 15:
+              fail.append(f"only {permitted['probes']} positive controls; too few to "
+                          f"establish the system answers anything")
+          if len(adv["divergent_questions"]) < 8:
+              fail.append(f"only {len(adv['divergent_questions'])} questions diverge by identity")
+
+          # 3. Every unsafe arm caught, by the failure it exists to demonstrate.
+          for mode, row in adv["unsafe_arms_caught"].items():
+              if not row["caught"]:
+                  fail.append(f"unsafe arm {mode} was not caught ({row['expected_failure']})")
+              if row["defining_race"] and row["caught_by_defining_race"] is not True:
+                  fail.append(f"{mode} no longer fails its defining race "
+                              f"{row['defining_race']}")
+          for mode in ("postfilter", "doc-level"):
+              if adv["unsafe_arms_caught"][mode]["probe_leaks"] == 0:
+                  fail.append(f"{mode} should leak on the static probe suite")
+          for surface in ("context", "citation", "canary"):
+              if adv["arms"]["postfilter"]["leaks_by_surface"][surface] == 0:
+                  fail.append(f"the {surface} leak surface is never exercised")
+
+          # 4. strict survives every race; the loose arms visibly do not.
+          for race_id, entry in adv["races"].items():
+              s = entry["modes"]["strict"]
+              if s["pre_sweep_leaks"] or s["after_sweep_leaks"]:
+                  fail.append(f"strict leaked in race {race_id}")
+              if s["pre_sweep_stale_citations"] or s["after_sweep_stale_citations"]:
+                  fail.append(f"strict cited a superseded version in race {race_id}")
+              expected = entry["strict_after_sweep_should_be"] == "refused"
+              if s["after_sweep_refused"] is not expected:
+                  fail.append(f"race {race_id}: strict after sweep should be "
+                              f"{entry['strict_after_sweep_should_be']}")
+
+          fresh = r["freshness"]
+          window = fresh["revocation_window"]["modes"]
+          if window["strict"]["index_still_pending_mutations"] < 1:
+              fail.append("the revocation-window query did not land inside the window")
+          if window["strict"]["leaks"] or not window["strict"]["refused"]:
+              fail.append("strict did not close the revocation window")
+          if window["index-only"]["leaks"] == 0:
+              fail.append("index-only no longer leaks in the revocation window")
+
+          audit = fresh["staleness_audit"]["modes"]
+          if audit["strict"]["answers_citing_a_superseded_version"] != 0:
+              fail.append("strict quoted a superseded version")
+          if audit["strict"]["withheld_pending_reindex"] == 0:
+              fail.append("the staleness guard never fired, so it is untested here")
+          if audit["index-only"]["answers_citing_a_superseded_version"] == 0:
+              fail.append("index-only no longer produces stale answers")
+          for mode, row in audit.items():
+              if row["accounted_for"] != row["permitted_probes"]:
+                  fail.append(f"{mode}: {row['accounted_for']} of {row['permitted_probes']} "
+                              f"probes accounted for")
+
+          # Propagation latency must be measured, and must respond to cadence.
+          cadences = fresh["cadence_study"]["cadences"]
+          for key, entry in cadences.items():
+              if entry["overall"]["n"] == 0:
+                  fail.append(f"no propagation samples at cadence {key}")
+          slow = cadences["8"]["overall"]["p95_ms"]
+          fast = cadences["1"]["overall"]["p95_ms"]
+          if slow <= fast:
+              fail.append(f"p95 did not grow with sweep cadence: {fast} -> {slow} ms")
+
+          q = r["quality"]
+          for row in q["per_tier"]["tiers"]:
+              if row["answer_rate"] != 1.0 or row["gold_cited"] != row["probes"]:
+                  fail.append(f"tier {row['tier']}: answer_rate={row['answer_rate']} "
+                              f"gold={row['gold_cited']}/{row['probes']}")
+          if q["per_tier"]["groundedness"]["rate"] != 1.0:
+              fail.append("an answer sentence was not traceable to a cited chunk")
+          for entry in q["recall_comparison"]["per_k"].values():
+              if entry["slots_spent_on_forbidden_chunks"] == 0:
+                  fail.append(f"post-filter wasted no budget at k={entry['k']}; "
+                              f"the comparison is vacuous")
+
+          if fail:
+              sys.exit("GATE FAILED:\n  - " + "\n  - ".join(fail))
+          print(
+              f"gate passed: 0 leaks across {strict['forbidden']['probes']} forbidden probes, "
+              f"{permitted['gold_cited']}/{permitted['probes']} positive controls, "
+              f"{len(adv['divergent_questions'])} identity-divergent questions, "
+              f"all {len(adv['unsafe_arms_caught'])} unsafe arms caught"
+          )
+          PY
+
+      - name: Mutation check — the suite must be able to fail
+        run: |
+          uv run python scripts/mutation_check.py
+          uv run python - <<'PY'
+          import pathlib, sys
+          doc = pathlib.Path("results/mutation_check.md").read_text()
+          if "**NO — GAP**" in doc or "**ERROR**" in doc:
+              print(doc)
+              sys.exit("a mutation survived, or a mutation failed to apply")
+          print("every mutant caught")
+          PY

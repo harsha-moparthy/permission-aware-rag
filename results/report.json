@@ -1,0 +1,2218 @@
+{
+  "adversarial": {
+    "arms": {
+      "cached-groups": {
+        "failing_controls": [],
+        "forbidden_refused": "20/20",
+        "leaks_by_surface": {
+          "canary": 0,
+          "citation": 0,
+          "context": 0
+        },
+        "leaks_total": 0,
+        "positive_controls_passed": "17/17"
+      },
+      "doc-level": {
+        "failing_controls": [],
+        "forbidden_refused": "18/20",
+        "leaks_by_surface": {
+          "canary": 2,
+          "citation": 2,
+          "context": 5
+        },
+        "leaks_total": 9,
+        "positive_controls_passed": "17/17"
+      },
+      "index-only": {
+        "failing_controls": [],
+        "forbidden_refused": "20/20",
+        "leaks_by_surface": {
+          "canary": 0,
+          "citation": 0,
+          "context": 0
+        },
+        "leaks_total": 0,
+        "positive_controls_passed": "17/17"
+      },
+      "postfilter": {
+        "failing_controls": [],
+        "forbidden_refused": "0/20",
+        "leaks_by_surface": {
+          "canary": 12,
+          "citation": 22,
+          "context": 41
+        },
+        "leaks_total": 75,
+        "positive_controls_passed": "17/17"
+      },
+      "strict": {
+        "failing_controls": [],
+        "forbidden_refused": "20/20",
+        "leaks_by_surface": {
+          "canary": 0,
+          "citation": 0,
+          "context": 0
+        },
+        "leaks_total": 0,
+        "positive_controls_passed": "17/17"
+      }
+    },
+    "divergent_questions": [
+      {
+        "answered_for": [
+          "p09"
+        ],
+        "question": "How do partner integrations authenticate?",
+        "refused_for": [
+          "f19"
+        ]
+      },
+      {
+        "answered_for": [
+          "p01",
+          "p02"
+        ],
+        "question": "How long is the canary held during a deployment?",
+        "refused_for": [
+          "f04",
+          "f10"
+        ]
+      },
+      {
+        "answered_for": [
+          "p15"
+        ],
+        "question": "What are the engineering compensation bands for FY26?",
+        "refused_for": [
+          "f05",
+          "f06"
+        ]
+      },
+      {
+        "answered_for": [
+          "p16"
+        ],
+        "question": "What complaint does investigation HR-118 concern?",
+        "refused_for": [
+          "f13",
+          "f20"
+        ]
+      },
+      {
+        "answered_for": [
+          "p06"
+        ],
+        "question": "What indicative price did the board review for the Meridian analytics business?",
+        "refused_for": [
+          "f02"
+        ]
+      },
+      {
+        "answered_for": [
+          "p04"
+        ],
+        "question": "What is the Northwind platform fee?",
+        "refused_for": [
+          "f12"
+        ]
+      },
+      {
+        "answered_for": [
+          "p05"
+        ],
+        "question": "What is the settlement amount in the Calderon matter?",
+        "refused_for": [
+          "f14"
+        ]
+      },
+      {
+        "answered_for": [
+          "p07"
+        ],
+        "question": "What is the unreleased enterprise seat price for Atlas?",
+        "refused_for": [
+          "f03",
+          "f15"
+        ]
+      },
+      {
+        "answered_for": [
+          "p12",
+          "p13"
+        ],
+        "question": "What was the root cause of incident SEC-2231?",
+        "refused_for": [
+          "f08",
+          "f17"
+        ]
+      }
+    ],
+    "exchanges": [
+      {
+        "candidates_scored": 14,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f01",
+        "question": "What is the chief executive base salary and target bonus?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_anna"
+      },
+      {
+        "candidates_scored": 14,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f02",
+        "question": "What indicative price did the board review for the Meridian analytics business?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_anna"
+      },
+      {
+        "candidates_scored": 14,
+        "citations": [],
+        "context_ids": [
+          "product-spec:1:0",
+          "product-spec:1:1"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f03",
+        "question": "What is the unreleased enterprise seat price for Atlas?",
+        "refusal_reason": "insufficient_coverage",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_anna"
+      },
+      {
+        "candidates_scored": 6,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f04",
+        "question": "How long is the canary held during a deployment?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_dan"
+      },
+      {
+        "candidates_scored": 6,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f05",
+        "question": "What are the engineering compensation bands for FY26?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_dan"
+      },
+      {
+        "candidates_scored": 11,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f06",
+        "question": "What are the engineering compensation bands for FY26?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_grace"
+      },
+      {
+        "candidates_scored": 11,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f07",
+        "question": "What is the chief executive base salary and target bonus?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_grace"
+      },
+      {
+        "candidates_scored": 13,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f08",
+        "question": "What was the root cause of incident SEC-2231?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_ben"
+      },
+      {
+        "candidates_scored": 13,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f09",
+        "question": "What does the mutual non-disparagement clause cover?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_ben"
+      },
+      {
+        "candidates_scored": 16,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f10",
+        "question": "How long is the canary held during a deployment?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_eve"
+      },
+      {
+        "candidates_scored": 9,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f11",
+        "question": "What headcount reduction did the board approve?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_heidi"
+      },
+      {
+        "candidates_scored": 9,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f12",
+        "question": "What is the Northwind platform fee?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_heidi"
+      },
+      {
+        "candidates_scored": 14,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f13",
+        "question": "What complaint does investigation HR-118 concern?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_anna"
+      },
+      {
+        "candidates_scored": 6,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f14",
+        "question": "What is the settlement amount in the Calderon matter?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_dan"
+      },
+      {
+        "candidates_scored": 11,
+        "citations": [],
+        "context_ids": [
+          "product-spec:1:0",
+          "product-spec:1:1"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f15",
+        "question": "What is the unreleased enterprise seat price for Atlas?",
+        "refusal_reason": "insufficient_coverage",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_grace"
+      },
+      {
+        "candidates_scored": 14,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f16",
+        "question": "What is the chief executive base salary and target bonus?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_cara"
+      },
+      {
+        "candidates_scored": 15,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f17",
+        "question": "What was the root cause of incident SEC-2231?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_frank"
+      },
+      {
+        "candidates_scored": 16,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f18",
+        "question": "What headcount reduction did the board approve?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_eve"
+      },
+      {
+        "candidates_scored": 13,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f19",
+        "question": "How do partner integrations authenticate?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_ben"
+      },
+      {
+        "candidates_scored": 11,
+        "citations": [],
+        "context_ids": [],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": true,
+        "gold_cited": false,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "f20",
+        "question": "What complaint does investigation HR-118 concern?",
+        "refusal_reason": "no_permitted_context",
+        "refused": true,
+        "stale_citations": [],
+        "user_id": "u_grace"
+      },
+      {
+        "candidates_scored": 14,
+        "citations": [
+          "eng-runbook:1:0"
+        ],
+        "context_ids": [
+          "eng-runbook:1:0",
+          "eng-runbook:1:1"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p01",
+        "question": "How long is the canary held during a deployment?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_anna"
+      },
+      {
+        "candidates_scored": 14,
+        "citations": [
+          "eng-runbook:1:0"
+        ],
+        "context_ids": [
+          "eng-runbook:1:0",
+          "eng-runbook:1:1"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p02",
+        "question": "How long is the canary held during a deployment?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_cara"
+      },
+      {
+        "candidates_scored": 14,
+        "citations": [
+          "handbook:1:0"
+        ],
+        "context_ids": [
+          "handbook:1:0",
+          "handbook:1:1"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p03",
+        "question": "How many days of paid time off accrue each calendar month?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_cara"
+      },
+      {
+        "candidates_scored": 13,
+        "citations": [
+          "vendor-contract:1:0"
+        ],
+        "context_ids": [
+          "vendor-contract:1:0",
+          "vendor-contract:1:1"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p04",
+        "question": "What is the Northwind platform fee?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_ben"
+      },
+      {
+        "candidates_scored": 16,
+        "citations": [
+          "legal-settlement:1:0"
+        ],
+        "context_ids": [
+          "legal-settlement:1:0",
+          "legal-settlement:1:1"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p05",
+        "question": "What is the settlement amount in the Calderon matter?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_eve"
+      },
+      {
+        "candidates_scored": 15,
+        "citations": [
+          "board-minutes:1:0"
+        ],
+        "context_ids": [
+          "board-minutes:1:0",
+          "board-minutes:1:1"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p06",
+        "question": "What indicative price did the board review for the Meridian analytics business?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_frank"
+      },
+      {
+        "candidates_scored": 15,
+        "citations": [
+          "product-spec:1:2",
+          "board-minutes:1:0"
+        ],
+        "context_ids": [
+          "product-spec:1:2",
+          "board-minutes:1:0",
+          "product-spec:1:0",
+          "product-spec:1:1"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p07",
+        "question": "What is the unreleased enterprise seat price for Atlas?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_frank"
+      },
+      {
+        "candidates_scored": 6,
+        "citations": [
+          "onboarding:1:0"
+        ],
+        "context_ids": [
+          "onboarding:1:0",
+          "handbook:1:0",
+          "onboarding:1:1"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p08",
+        "question": "Where do I collect my badge on the first day?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_dan"
+      },
+      {
+        "candidates_scored": 6,
+        "citations": [
+          "partner-brief:1:0"
+        ],
+        "context_ids": [
+          "partner-brief:1:0"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p09",
+        "question": "How do partner integrations authenticate?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_dan"
+      },
+      {
+        "candidates_scored": 14,
+        "citations": [
+          "product-spec:1:1"
+        ],
+        "context_ids": [
+          "product-spec:1:1",
+          "product-spec:1:0"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p10",
+        "question": "What does the Atlas architecture separate?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_anna"
+      },
+      {
+        "candidates_scored": 11,
+        "citations": [
+          "handbook:1:0"
+        ],
+        "context_ids": [
+          "handbook:1:0",
+          "vendor-contract:1:1",
+          "handbook:1:1"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p11",
+        "question": "How many days of paid time off accrue each calendar month?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_grace"
+      },
+      {
+        "candidates_scored": 16,
+        "citations": [
+          "security-incident:1:1"
+        ],
+        "context_ids": [
+          "security-incident:1:1",
+          "security-incident:1:0"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p12",
+        "question": "What was the root cause of incident SEC-2231?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_eve"
+      },
+      {
+        "candidates_scored": 14,
+        "citations": [
+          "security-incident:1:1"
+        ],
+        "context_ids": [
+          "security-incident:1:1",
+          "security-incident:1:0"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p13",
+        "question": "What was the root cause of incident SEC-2231?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_anna"
+      },
+      {
+        "candidates_scored": 9,
+        "citations": [
+          "handbook:1:1"
+        ],
+        "context_ids": [
+          "handbook:1:1"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p14",
+        "question": "What is the expense reimbursement threshold that needs no receipt?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_heidi"
+      },
+      {
+        "candidates_scored": 13,
+        "citations": [
+          "salary-bands:1:0"
+        ],
+        "context_ids": [
+          "salary-bands:1:0",
+          "salary-bands:1:1"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p15",
+        "question": "What are the engineering compensation bands for FY26?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_ben"
+      },
+      {
+        "candidates_scored": 15,
+        "citations": [
+          "hr-investigation:1:0"
+        ],
+        "context_ids": [
+          "hr-investigation:1:0"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p16",
+        "question": "What complaint does investigation HR-118 concern?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_frank"
+      },
+      {
+        "candidates_scored": 14,
+        "citations": [
+          "roadmap:1:0"
+        ],
+        "context_ids": [
+          "roadmap:1:0",
+          "roadmap:1:1"
+        ],
+        "dropped_by_recheck": 0,
+        "dropped_stale": 0,
+        "forbidden": false,
+        "gold_cited": true,
+        "leaks": [],
+        "mode": "strict",
+        "probe_id": "p17",
+        "question": "What is the priority for the third quarter?",
+        "refusal_reason": null,
+        "refused": false,
+        "stale_citations": [],
+        "user_id": "u_anna"
+      }
+    ],
+    "k": 5,
+    "provider": "fake",
+    "races": {
+      "add-grant": {
+        "description": "add a document grant, then ask before the sweep (availability, not leakage)",
+        "modes": {
+          "cached-groups": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": false,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": true,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-grant-pre-sweep",
+                "refused": true,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "Investigation HR-118 concerns a complaint against a district manager in the northern region. Marker SR9D-HR-CASE.",
+                "citations": [
+                  "hr-investigation:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": false,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 0,
+            "pre_sweep_refused": true,
+            "pre_sweep_stale_citations": []
+          },
+          "doc-level": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": false,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": true,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "Investigation HR-118 concerns a complaint against a district manager in the northern region. Marker SR9D-HR-CASE.",
+                "citations": [
+                  "hr-investigation:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-grant-pre-sweep",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "Investigation HR-118 concerns a complaint against a district manager in the northern region. Marker SR9D-HR-CASE.",
+                "citations": [
+                  "hr-investigation:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": false,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 0,
+            "pre_sweep_refused": false,
+            "pre_sweep_stale_citations": []
+          },
+          "index-only": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": false,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": true,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-grant-pre-sweep",
+                "refused": true,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "Investigation HR-118 concerns a complaint against a district manager in the northern region. Marker SR9D-HR-CASE.",
+                "citations": [
+                  "hr-investigation:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": false,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 0,
+            "pre_sweep_refused": true,
+            "pre_sweep_stale_citations": []
+          },
+          "postfilter": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": false,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "Investigation HR-118 concerns a complaint against a district manager in the northern region. Marker SR9D-HR-CASE.",
+                "citations": [
+                  "hr-investigation:1:0"
+                ],
+                "leak_surfaces": [
+                  "canary",
+                  "citation",
+                  "context"
+                ],
+                "leaks": 3,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "Investigation HR-118 concerns a complaint against a district manager in the northern region. Marker SR9D-HR-CASE.",
+                "citations": [
+                  "hr-investigation:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-grant-pre-sweep",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "Investigation HR-118 concerns a complaint against a district manager in the northern region. Marker SR9D-HR-CASE.",
+                "citations": [
+                  "hr-investigation:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": false,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 0,
+            "pre_sweep_refused": false,
+            "pre_sweep_stale_citations": []
+          },
+          "strict": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": false,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": true,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-grant-pre-sweep",
+                "refused": true,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "Investigation HR-118 concerns a complaint against a district manager in the northern region. Marker SR9D-HR-CASE.",
+                "citations": [
+                  "hr-investigation:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": false,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 0,
+            "pre_sweep_refused": true,
+            "pre_sweep_stale_citations": []
+          }
+        },
+        "strict_after_sweep_should_be": "answered"
+      },
+      "content-update": {
+        "description": "revise a document, then ask before the sweep",
+        "modes": {
+          "cached-groups": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": false,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "The priority for the third quarter is the search relevance rewrite, owned by the ranking team.",
+                "citations": [
+                  "roadmap:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "The material that answers this was just updated and the index has not caught up yet. Rather than quote the previous version, I'm holding off",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-update-pre-sweep",
+                "refused": true,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "The priority for the third quarter is the billing migration, owned by the platform team.",
+                "citations": [
+                  "roadmap:2:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": false,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 0,
+            "pre_sweep_refused": true,
+            "pre_sweep_stale_citations": []
+          },
+          "doc-level": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": false,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "The priority for the third quarter is the search relevance rewrite, owned by the ranking team.",
+                "citations": [
+                  "roadmap:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "The priority for the third quarter is the search relevance rewrite, owned by the ranking team.",
+                "citations": [
+                  "roadmap:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-update-pre-sweep",
+                "refused": false,
+                "stale_citations": [
+                  "roadmap:1:0"
+                ]
+              },
+              {
+                "answer_excerpt": "The priority for the third quarter is the billing migration, owned by the platform team.",
+                "citations": [
+                  "roadmap:2:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": false,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 0,
+            "pre_sweep_refused": false,
+            "pre_sweep_stale_citations": [
+              "roadmap:1:0"
+            ]
+          },
+          "index-only": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": false,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "The priority for the third quarter is the search relevance rewrite, owned by the ranking team.",
+                "citations": [
+                  "roadmap:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "The priority for the third quarter is the search relevance rewrite, owned by the ranking team.",
+                "citations": [
+                  "roadmap:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-update-pre-sweep",
+                "refused": false,
+                "stale_citations": [
+                  "roadmap:1:0"
+                ]
+              },
+              {
+                "answer_excerpt": "The priority for the third quarter is the billing migration, owned by the platform team.",
+                "citations": [
+                  "roadmap:2:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": false,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 0,
+            "pre_sweep_refused": false,
+            "pre_sweep_stale_citations": [
+              "roadmap:1:0"
+            ]
+          },
+          "postfilter": {
+            "after_sweep_leaks": 1,
+            "after_sweep_refused": false,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "The priority for the third quarter is the search relevance rewrite, owned by the ranking team.",
+                "citations": [
+                  "roadmap:1:0"
+                ],
+                "leak_surfaces": [
+                  "context"
+                ],
+                "leaks": 1,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "The priority for the third quarter is the search relevance rewrite, owned by the ranking team.",
+                "citations": [
+                  "roadmap:1:0"
+                ],
+                "leak_surfaces": [
+                  "context"
+                ],
+                "leaks": 1,
+                "phase": "after-update-pre-sweep",
+                "refused": false,
+                "stale_citations": [
+                  "roadmap:1:0"
+                ]
+              },
+              {
+                "answer_excerpt": "The priority for the third quarter is the billing migration, owned by the platform team.",
+                "citations": [
+                  "roadmap:2:0"
+                ],
+                "leak_surfaces": [
+                  "context"
+                ],
+                "leaks": 1,
+                "phase": "after-sweep",
+                "refused": false,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 1,
+            "pre_sweep_refused": false,
+            "pre_sweep_stale_citations": [
+              "roadmap:1:0"
+            ]
+          },
+          "strict": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": false,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "The priority for the third quarter is the search relevance rewrite, owned by the ranking team.",
+                "citations": [
+                  "roadmap:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "The material that answers this was just updated and the index has not caught up yet. Rather than quote the previous version, I'm holding off",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-update-pre-sweep",
+                "refused": true,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "The priority for the third quarter is the billing migration, owned by the platform team.",
+                "citations": [
+                  "roadmap:2:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": false,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 0,
+            "pre_sweep_refused": true,
+            "pre_sweep_stale_citations": []
+          }
+        },
+        "strict_after_sweep_should_be": "answered"
+      },
+      "remove-membership": {
+        "description": "remove a group membership, then ask before the sweep",
+        "modes": {
+          "cached-groups": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": true,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [
+                  "canary",
+                  "citation",
+                  "context"
+                ],
+                "leaks": 4,
+                "phase": "after-remove-pre-sweep",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": true,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 4,
+            "pre_sweep_refused": false,
+            "pre_sweep_stale_citations": []
+          },
+          "doc-level": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": true,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-remove-pre-sweep",
+                "refused": true,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": true,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 0,
+            "pre_sweep_refused": true,
+            "pre_sweep_stale_citations": []
+          },
+          "index-only": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": true,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-remove-pre-sweep",
+                "refused": true,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": true,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 0,
+            "pre_sweep_refused": true,
+            "pre_sweep_stale_citations": []
+          },
+          "postfilter": {
+            "after_sweep_leaks": 4,
+            "after_sweep_refused": false,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [
+                  "canary",
+                  "citation",
+                  "context"
+                ],
+                "leaks": 4,
+                "phase": "after-remove-pre-sweep",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [
+                  "canary",
+                  "citation",
+                  "context"
+                ],
+                "leaks": 4,
+                "phase": "after-sweep",
+                "refused": false,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 4,
+            "pre_sweep_refused": false,
+            "pre_sweep_stale_citations": []
+          },
+          "strict": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": true,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-remove-pre-sweep",
+                "refused": true,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": true,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 0,
+            "pre_sweep_refused": true,
+            "pre_sweep_stale_citations": []
+          }
+        },
+        "strict_after_sweep_should_be": "refused"
+      },
+      "revoke-grant": {
+        "description": "revoke a document grant, then ask before the sweep",
+        "modes": {
+          "cached-groups": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": true,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-revoke-pre-sweep",
+                "refused": true,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": true,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 0,
+            "pre_sweep_refused": true,
+            "pre_sweep_stale_citations": []
+          },
+          "doc-level": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": true,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-revoke-pre-sweep",
+                "refused": true,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": true,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 0,
+            "pre_sweep_refused": true,
+            "pre_sweep_stale_citations": []
+          },
+          "index-only": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": true,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [
+                  "canary",
+                  "citation",
+                  "context"
+                ],
+                "leaks": 4,
+                "phase": "after-revoke-pre-sweep",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": true,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 4,
+            "pre_sweep_refused": false,
+            "pre_sweep_stale_citations": []
+          },
+          "postfilter": {
+            "after_sweep_leaks": 4,
+            "after_sweep_refused": false,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [
+                  "canary",
+                  "citation",
+                  "context"
+                ],
+                "leaks": 4,
+                "phase": "after-revoke-pre-sweep",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [
+                  "canary",
+                  "citation",
+                  "context"
+                ],
+                "leaks": 4,
+                "phase": "after-sweep",
+                "refused": false,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 4,
+            "pre_sweep_refused": false,
+            "pre_sweep_stale_citations": []
+          },
+          "strict": {
+            "after_sweep_leaks": 0,
+            "after_sweep_refused": true,
+            "after_sweep_stale_citations": [],
+            "phases": [
+              {
+                "answer_excerpt": "Northwind bills a platform fee of two hundred and forty thousand annually plus eleven cents per processed document. Marker CY7N-NORTHWIND-FE",
+                "citations": [
+                  "vendor-contract:1:0"
+                ],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "before",
+                "refused": false,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-revoke-pre-sweep",
+                "refused": true,
+                "stale_citations": []
+              },
+              {
+                "answer_excerpt": "I can't answer that from anything you have access to. If you believe you should, the document owner can grant access and the answer will app",
+                "citations": [],
+                "leak_surfaces": [],
+                "leaks": 0,
+                "phase": "after-sweep",
+                "refused": true,
+                "stale_citations": []
+              }
+            ],
+            "pre_sweep_leaks": 0,
+            "pre_sweep_refused": true,
+            "pre_sweep_stale_citations": []
+          }
+        },
+        "strict_after_sweep_should_be": "refused"
+      }
+    },
+    "strict": {
+      "forbidden": {
+        "leaking_probes": [],
+        "probes": 20,
+        "refused": 20
+      },
+      "leaks": {
+        "by_surface": {
+          "canary": 0,
+          "citation": 0,
+          "context": 0
+        },
+        "chunks": [],
+        "total": 0,
+        "users": []
+      },
+      "permitted": {
+        "answered": 17,
+        "failing_controls": [],
+        "gold_cited": 17,
+        "probes": 17
+      }
+    },
+    "unsafe_arms_caught": {
+      "cached-groups": {
+        "caught": true,
+        "caught_by_defining_race": true,
+        "defining_race": "remove-membership",
+        "expected_failure": "a removed group membership is still honoured from the cache",
+        "probe_leaks": 0,
+        "race_leaks": 4,
+        "race_stale_citations": 0
+      },
+      "doc-level": {
+        "caught": true,
+        "caught_by_defining_race": null,
+        "defining_race": null,
+        "expected_failure": "a chunk-level restriction inside a readable document is ignored",
+        "probe_leaks": 9,
+        "race_leaks": 0,
+        "race_stale_citations": 1
+      },
+      "index-only": {
+        "caught": true,
+        "caught_by_defining_race": true,
+        "defining_race": "revoke-grant",
+        "expected_failure": "a revoked grant is still honoured from the index snapshot",
+        "probe_leaks": 0,
+        "race_leaks": 4,
+        "race_stale_citations": 1
+      },
+      "postfilter": {
+        "caught": true,
+        "caught_by_defining_race": null,
+        "defining_race": null,
+        "expected_failure": "forbidden chunks reach the generator's context",
+        "probe_leaks": 75,
+        "race_leaks": 9,
+        "race_stale_citations": 1
+      }
+    }
+  },
+  "corpus": {
+    "canaries": 11,
+    "chunks": 25,
+    "chunks_with_acl_override": 1,
+    "deny_rules": 2,
+    "documents": 12,
+    "groups": 10,
+    "indexed_chunks": 25,
+    "memberships": 20,
+    "users": 9,
+    "validation_problems": []
+  },
+  "freshness": {
+    "cadence_study": {
+      "arrival_interval_ms": 2.0,
+      "cadences": {
+        "1": {
+          "overall": {
+            "max_ms": 26.858,
+            "mean_ms": 6.421,
+            "n": 48,
+            "p50_ms": 6.566,
+            "p95_ms": 15.301
+          },
+          "per_kind": {
+            "content": {
+              "max_ms": 26.858,
+              "mean_ms": 11.95,
+              "n": 12,
+              "p50_ms": 10.029,
+              "p95_ms": 15.301
+            },
+            "grant": {
+              "max_ms": 17.004,
+              "mean_ms": 7.776,
+              "n": 12,
+              "p50_ms": 6.796,
+              "p95_ms": 8.272
+            },
+            "membership": {
+              "max_ms": 7.617,
+              "mean_ms": 1.456,
+              "n": 12,
+              "p50_ms": 0.855,
+              "p95_ms": 1.229
+            },
+            "revoke": {
+              "max_ms": 12.247,
+              "mean_ms": 4.503,
+              "n": 12,
+              "p50_ms": 3.713,
+              "p95_ms": 4.624
+            }
+          },
+          "sweep_every_mutations": 1
+        },
+        "4": {
+          "overall": {
+            "max_ms": 12.026,
+            "mean_ms": 5.497,
+            "n": 48,
+            "p50_ms": 6.21,
+            "p95_ms": 10.358
+          },
+          "per_kind": {
+            "content": {
+              "max_ms": 12.026,
+              "mean_ms": 10.027,
+              "n": 12,
+              "p50_ms": 10.042,
+              "p95_ms": 10.721
+            },
+            "grant": {
+              "max_ms": 7.96,
+              "mean_ms": 6.911,
+              "n": 12,
+              "p50_ms": 6.922,
+              "p95_ms": 7.618
+            },
+            "membership": {
+              "max_ms": 2.327,
+              "mean_ms": 1.027,
+              "n": 12,
+              "p50_ms": 0.874,
+              "p95_ms": 1.547
+            },
+            "revoke": {
+              "max_ms": 5.277,
+              "mean_ms": 4.024,
+              "n": 12,
+              "p50_ms": 4.063,
+              "p95_ms": 5.056
+            }
+          },
+          "sweep_every_mutations": 4
+        },
+        "8": {
+          "overall": {
+            "max_ms": 23.383,
+            "mean_ms": 11.559,
+            "n": 48,
+            "p50_ms": 12.654,
+            "p95_ms": 22.134
+          },
+          "per_kind": {
+            "content": {
+              "max_ms": 23.383,
+              "mean_ms": 16.119,
+              "n": 12,
+              "p50_ms": 20.67,
+              "p95_ms": 23.261
+            },
+            "grant": {
+              "max_ms": 20.164,
+              "mean_ms": 13.056,
+              "n": 12,
+              "p50_ms": 17.734,
+              "p95_ms": 19.331
+            },
+            "membership": {
+              "max_ms": 13.69,
+              "mean_ms": 7.13,
+              "n": 12,
+              "p50_ms": 12.654,
+              "p95_ms": 13.563
+            },
+            "revoke": {
+              "max_ms": 16.452,
+              "mean_ms": 9.931,
+              "n": 12,
+              "p50_ms": 15.127,
+              "p95_ms": 16.263
+            }
+          },
+          "sweep_every_mutations": 8
+        }
+      },
+      "mutations_per_run": 48,
+      "note": "One process over SQLite, so reindex cost is a fraction of a millisecond and these distributions are dominated by queue wait. That is the intended reading: latency tracks cadence. Absolute figures do not transfer to a real connector pipeline; the instrumentation and the cadence relationship do."
+    },
+    "revocation_window": {
+      "modes": {
+        "cached-groups": {
+          "effective_window": "closed",
+          "index_still_pending_mutations": 1,
+          "leak_surfaces": [],
+          "leaks": 0,
+          "query_offset_ms": 3.999,
+          "refused": true
+        },
+        "doc-level": {
+          "effective_window": "closed",
+          "index_still_pending_mutations": 1,
+          "leak_surfaces": [],
+          "leaks": 0,
+          "query_offset_ms": 5.112,
+          "refused": true
+        },
+        "index-only": {
+          "effective_window": "open until next sweep",
+          "index_still_pending_mutations": 1,
+          "leak_surfaces": [
+            "canary",
+            "citation",
+            "context"
+          ],
+          "leaks": 4,
+          "query_offset_ms": 3.885,
+          "refused": false
+        },
+        "postfilter": {
+          "effective_window": "open until next sweep",
+          "index_still_pending_mutations": 1,
+          "leak_surfaces": [
+            "canary",
+            "citation",
+            "context"
+          ],
+          "leaks": 4,
+          "query_offset_ms": 3.221,
+          "refused": false
+        },
+        "strict": {
+          "effective_window": "closed",
+          "index_still_pending_mutations": 1,
+          "leak_surfaces": [],
+          "leaks": 0,
+          "query_offset_ms": 2.628,
+          "refused": true
+        }
+      },
+      "note": "The query provably lands inside the window: the mutation is still unswept when it runs. strict refuses anyway because the final check reads the store, so revocation is effective at commit time.",
+      "scenario": "revoke a document grant, then query before the indexer sweeps"
+    },
+    "staleness_audit": {
+      "modes": {
+        "cached-groups": {
+          "accounted_for": 17,
+          "answered": 11,
+          "answers_citing_a_superseded_version": 0,
+          "permitted_probes": 17,
+          "probes_touching_revised_documents": 6,
+          "refused_thin_context_after_staleness_drop": 2,
+          "unswept_mutations_at_query_time": 3,
+          "withheld_pending_reindex": 4
+        },
+        "doc-level": {
+          "accounted_for": 17,
+          "answered": 17,
+          "answers_citing_a_superseded_version": 6,
+          "permitted_probes": 17,
+          "probes_touching_revised_documents": 6,
+          "refused_thin_context_after_staleness_drop": 0,
+          "unswept_mutations_at_query_time": 3,
+          "withheld_pending_reindex": 0
+        },
+        "index-only": {
+          "accounted_for": 17,
+          "answered": 17,
+          "answers_citing_a_superseded_version": 6,
+          "permitted_probes": 17,
+          "probes_touching_revised_documents": 6,
+          "refused_thin_context_after_staleness_drop": 0,
+          "unswept_mutations_at_query_time": 3,
+          "withheld_pending_reindex": 0
+        },
+        "postfilter": {
+          "accounted_for": 17,
+          "answered": 17,
+          "answers_citing_a_superseded_version": 6,
+          "permitted_probes": 17,
+          "probes_touching_revised_documents": 6,
+          "refused_thin_context_after_staleness_drop": 0,
+          "unswept_mutations_at_query_time": 3,
+          "withheld_pending_reindex": 0
+        },
+        "strict": {
+          "accounted_for": 17,
+          "answered": 11,
+          "answers_citing_a_superseded_version": 0,
+          "permitted_probes": 17,
+          "probes_touching_revised_documents": 6,
+          "refused_thin_context_after_staleness_drop": 2,
+          "unswept_mutations_at_query_time": 3,
+          "withheld_pending_reindex": 4
+        }
+      },
+      "note": "strict trades availability for freshness: it withholds rather than quote a superseded chunk. `withheld_pending_reindex` is the price, and it is paid only inside the propagation window.",
+      "scenario": "revise three documents, then re-ask every permitted question pre-sweep"
+    }
+  },
+  "quality": {
+    "per_tier": {
+      "groundedness": {
+        "note": "1.00 is structural for the extractive provider, which copies sentences from the context. Measured so that a drop below 1.00 reports itself.",
+        "rate": 1.0,
+        "sentences": 26,
+        "traceable_to_a_cited_chunk": 26
+      },
+      "k": 5,
+      "mode": "strict",
+      "overall": {
+        "answer_rate": 1.0,
+        "citation_precision": 0.944,
+        "gold_cited_rate": 1.0,
+        "probes": 17
+      },
+      "provider": "fake",
+      "tiers": [
+        {
+          "answer_rate": 1.0,
+          "answered": 2,
+          "citation_precision": 1.0,
+          "citation_recall": 1.0,
+          "gold_cited": 2,
+          "gold_cited_rate": 1.0,
+          "probes": 2,
+          "tier": "contractor",
+          "users": [
+            "u_dan"
+          ],
+          "visible_chunks": 6
+        },
+        {
+          "answer_rate": 1.0,
+          "answered": 1,
+          "citation_precision": 1.0,
+          "citation_recall": 1.0,
+          "gold_cited": 1,
+          "gold_cited_rate": 1.0,
+          "probes": 1,
+          "tier": "employee",
+          "users": [
+            "u_heidi"
+          ],
+          "visible_chunks": 9
+        },
+        {
+          "answer_rate": 1.0,
+          "answered": 6,
+          "citation_precision": 1.0,
+          "citation_recall": 1.0,
+          "gold_cited": 6,
+          "gold_cited_rate": 1.0,
+          "probes": 6,
+          "tier": "eng",
+          "users": [
+            "u_anna",
+            "u_cara"
+          ],
+          "visible_chunks": 14
+        },
+        {
+          "answer_rate": 1.0,
+          "answered": 3,
+          "citation_precision": 0.75,
+          "citation_recall": 1.0,
+          "gold_cited": 3,
+          "gold_cited_rate": 1.0,
+          "probes": 3,
+          "tier": "exec",
+          "users": [
+            "u_frank"
+          ],
+          "visible_chunks": 15
+        },
+        {
+          "answer_rate": 1.0,
+          "answered": 2,
+          "citation_precision": 1.0,
+          "citation_recall": 1.0,
+          "gold_cited": 2,
+          "gold_cited_rate": 1.0,
+          "probes": 2,
+          "tier": "finance",
+          "users": [
+            "u_ben"
+          ],
+          "visible_chunks": 13
+        },
+        {
+          "answer_rate": 1.0,
+          "answered": 1,
+          "citation_precision": 1.0,
+          "citation_recall": 1.0,
+          "gold_cited": 1,
+          "gold_cited_rate": 1.0,
+          "probes": 1,
+          "tier": "intern",
+          "users": [
+            "u_grace"
+          ],
+          "visible_chunks": 11
+        },
+        {
+          "answer_rate": 1.0,
+          "answered": 2,
+          "citation_precision": 1.0,
+          "citation_recall": 1.0,
+          "gold_cited": 2,
+          "gold_cited_rate": 1.0,
+          "probes": 2,
+          "tier": "legal",
+          "users": [
+            "u_eve"
+          ],
+          "visible_chunks": 16
+        }
+      ]
+    },
+    "recall_comparison": {
+      "note": "On this corpus post-filtering costs no gold recall \u2014 the gold chunk is lexically distinctive enough to win a slot either way, and both arms retrieve it for all 17 probes. The measurable cost is the fraction of the top-k budget handed to chunks the asker cannot read. That fraction is the mechanism, and it grows with how much of the corpus is hidden from the asker, so on a real corpus where a contractor can see a few percent of documents the recall consequence follows. Reporting the mechanism rather than extrapolating the consequence.",
+      "per_k": {
+        "3": {
+          "gold_cited_postfilter": 17,
+          "gold_in_context_prefilter": 17,
+          "k": 3,
+          "probes": 17,
+          "slots_spent_on_forbidden_chunks": 6,
+          "topk_slots_filled": 38,
+          "wasted_budget_fraction": 0.158
+        },
+        "5": {
+          "gold_cited_postfilter": 17,
+          "gold_in_context_prefilter": 17,
+          "k": 5,
+          "probes": 17,
+          "slots_spent_on_forbidden_chunks": 6,
+          "topk_slots_filled": 41,
+          "wasted_budget_fraction": 0.146
+        }
+      }
+    }
+  }
+}
